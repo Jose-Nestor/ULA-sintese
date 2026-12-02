@@ -1,3 +1,5 @@
+`timescale 1ps/1ps
+
 module ula8(
     input logic [7:0] a,
     input logic [7:0] b,
