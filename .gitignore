@@ -1,0 +1,8 @@
+xcelium.d/
+.simvision/
+waves.shm/
+*.history
+*.key
+*.vcd
+genus.log*
+genus.cmd*

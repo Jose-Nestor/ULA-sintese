@@ -1,0 +1,150 @@
+xrun(64): 24.09-s001: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.09-s001: Started on Dec 04, 2026 at 14:06:55 -03
+xrun
+	-64bit
+	-sv
+	rtl/ula8.sv
+	tb/ula8_tb.sv
+	-top ula8_tb
+	-access +rwc
+	-l simulacao_rtl.log
+Recompiling... reason: file './tb/ula8_tb.sv' is newer than expected.
+	expected: Fri Dec  4 10:30:24 2026
+	actual:   Fri Dec  4 10:30:31 2026
+file: tb/ula8_tb.sv
+	module worklib.ula8_tb:sv
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		ula8_tb
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.ula8_tb:sv <0x6106c393>
+			streams:  10, words: 42847
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              15      15
+		Scalar wires:            1       -
+		Vectored wires:          5       -
+		Always blocks:           1       1
+		Initial blocks:          4       4
+		Pseudo assignments:      5       -
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.ula8_tb:sv
+Loading snapshot worklib.ula8_tb:sv .................... Done
+xcelium> source /Tools/cadence/XCELIUM2409/tools/xcelium/files/xmsimrc
+xcelium> run
+Inicio dos testes
+-------- MODO LOGICO --------
+[PASS] NOT A A=00 B=ff M=1 S=000 F=ff
+[PASS] NOT A A=ff B=ff M=1 S=000 F=00
+[PASS] NOT A A=aa B=00 M=1 S=000 F=55
+[PASS] NOT A A=aa B=ff M=1 S=000 F=55
+[PASS] NOT A A=aa B=cc M=1 S=000 F=55
+[PASS] NOT A A=55 B=01 M=1 S=000 F=aa
+[PASS] NOR A=00 B=00 M=1 S=001 F=ff
+[PASS] NOR A=ff B=ff M=1 S=001 F=00
+[PASS] NOR A=00 B=ff M=1 S=001 F=00
+[PASS] NOR A=ff B=00 M=1 S=001 F=00
+[PASS] NOR A=aa B=55 M=1 S=001 F=00
+[PASS] NOR A=aa B=cc M=1 S=001 F=11
+[PASS] NAND A=00 B=00 M=1 S=010 F=ff
+[PASS] NAND A=ff B=ff M=1 S=010 F=00
+[PASS] NAND A=00 B=ff M=1 S=010 F=ff
+[PASS] NAND A=ff B=00 M=1 S=010 F=ff
+[PASS] NAND A=aa B=55 M=1 S=010 F=ff
+[PASS] NAND A=aa B=cc M=1 S=010 F=77
+[PASS] XNOR A=00 B=00 M=1 S=011 F=ff
+[PASS] XNOR A=ff B=ff M=1 S=011 F=ff
+[PASS] XNOR A=00 B=ff M=1 S=011 F=00
+[PASS] XNOR A=ff B=00 M=1 S=011 F=00
+[PASS] XNOR A=aa B=55 M=1 S=011 F=00
+[PASS] XNOR A=aa B=cc M=1 S=011 F=99
+[PASS] AND A=00 B=00 M=1 S=100 F=00
+[PASS] AND A=ff B=ff M=1 S=100 F=ff
+[PASS] AND A=00 B=ff M=1 S=100 F=00
+[PASS] AND A=ff B=00 M=1 S=100 F=00
+[PASS] AND A=aa B=55 M=1 S=100 F=00
+[PASS] AND A=aa B=cc M=1 S=100 F=88
+[PASS] OR A=00 B=00 M=1 S=101 F=00
+[PASS] OR A=ff B=ff M=1 S=101 F=ff
+[PASS] OR A=00 B=ff M=1 S=101 F=ff
+[PASS] OR A=ff B=00 M=1 S=101 F=ff
+[PASS] OR A=aa B=55 M=1 S=101 F=ff
+[PASS] OR A=aa B=cc M=1 S=101 F=ee
+[PASS] XOR A=00 B=00 M=1 S=110 F=00
+[PASS] XOR A=ff B=ff M=1 S=110 F=00
+[PASS] XOR A=00 B=ff M=1 S=110 F=ff
+[PASS] XOR A=ff B=00 M=1 S=110 F=ff
+[PASS] XOR A=aa B=55 M=1 S=110 F=ff
+[PASS] XOR A=aa B=cc M=1 S=110 F=66
+[PASS] NOT B A=ff B=00 M=1 S=111 F=ff
+[PASS] NOT B A=ff B=ff M=1 S=111 F=00
+[PASS] NOT B A=00 B=aa M=1 S=111 F=55
+[PASS] NOT B A=ff B=aa M=1 S=111 F=55
+[PASS] NOT B A=cc B=aa M=1 S=111 F=55
+[PASS] NOT B A=01 B=55 M=1 S=111 F=aa
+-------- MODO ARITMETICO --------
+[PASS] SOMA A=00 B=00 M=0 S=000 F=00
+[PASS] SOMA A=05 B=03 M=0 S=000 F=08
+[PASS] SOMA A=ff B=01 M=0 S=000 F=00
+[PASS] SOMA A=ff B=ff M=0 S=000 F=fe
+[PASS] SOMA A=7f B=01 M=0 S=000 F=80
+[PASS] SOMA A=aa B=55 M=0 S=000 F=ff
+[PASS] SUB A=00 B=00 M=0 S=001 F=00
+[PASS] SUB A=05 B=03 M=0 S=001 F=02
+[PASS] SUB A=03 B=05 M=0 S=001 F=fe
+[PASS] SUB A=00 B=01 M=0 S=001 F=ff
+[PASS] SUB A=ff B=ff M=0 S=001 F=00
+[PASS] SUB A=80 B=01 M=0 S=001 F=7f
+[PASS] MULT A=00 B=ff M=0 S=010 F=00
+[PASS] MULT A=ff B=00 M=0 S=010 F=00
+[PASS] MULT A=03 B=05 M=0 S=010 F=0f
+[PASS] MULT A=10 B=10 M=0 S=010 F=00
+[PASS] MULT A=ff B=ff M=0 S=010 F=01
+[PASS] MULT A=80 B=02 M=0 S=010 F=00
+[PASS] DIV A=00 B=05 M=0 S=011 F=00
+[PASS] DIV A=07 B=02 M=0 S=011 F=03
+[PASS] DIV A=ff B=02 M=0 S=011 F=7f
+[PASS] DIV A=03 B=05 M=0 S=011 F=00
+[PASS] DIV A=ff B=01 M=0 S=011 F=ff
+[PASS] DIV POR ZERO A=05 B=00 M=0 S=011 F=00
+[PASS] A - 1 A=00 B=00 M=0 S=100 F=ff
+[PASS] A - 1 A=01 B=ff M=0 S=100 F=00
+[PASS] A - 1 A=ff B=00 M=0 S=100 F=fe
+[PASS] A - 1 A=80 B=00 M=0 S=100 F=7f
+[PASS] A - 1 A=80 B=ff M=0 S=100 F=7f
+[PASS] A - 1 A=55 B=aa M=0 S=100 F=54
+[PASS] B - 1 A=00 B=00 M=0 S=101 F=ff
+[PASS] B - 1 A=ff B=01 M=0 S=101 F=00
+[PASS] B - 1 A=00 B=ff M=0 S=101 F=fe
+[PASS] B - 1 A=00 B=80 M=0 S=101 F=7f
+[PASS] B - 1 A=ff B=80 M=0 S=101 F=7f
+[PASS] B - 1 A=aa B=55 M=0 S=101 F=54
+[PASS] A + ~B A=00 B=00 M=0 S=110 F=ff
+[PASS] A + ~B A=ff B=00 M=0 S=110 F=fe
+[PASS] A + ~B A=00 B=ff M=0 S=110 F=00
+[PASS] A + ~B A=05 B=03 M=0 S=110 F=01
+[PASS] A + ~B A=03 B=05 M=0 S=110 F=fd
+[PASS] A + ~B A=aa B=55 M=0 S=110 F=54
+[PASS] ~A + B A=00 B=00 M=0 S=111 F=ff
+[PASS] ~A + B A=00 B=ff M=0 S=111 F=fe
+[PASS] ~A + B A=ff B=00 M=0 S=111 F=00
+[PASS] ~A + B A=05 B=03 M=0 S=111 F=fd
+[PASS] ~A + B A=03 B=05 M=0 S=111 F=01
+[PASS] ~A + B A=aa B=55 M=0 S=111 F=aa
+--------------------------------
+RELATORIO FINAL
+Total de testes : 96
+Testes aprovados: 96
+Testes reprovados: 0
+--------------------------------
+VERIFICACAO APROVADA
+Simulation complete via $finish(1) at time 480 NS + 0
+./tb/ula8_tb.sv:267         $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.09-s001: Exiting on Dec 04, 2026 at 14:06:57 -03  (total: 00:00:02)
